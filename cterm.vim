@@ -1,5 +1,5 @@
 {
-"regex_pattern": "cterm[fb]g=[0-9]{0,3}",
+"regex_pattern": "cterm[fb]?g?=[0-9]{0,3}",
 "colour_table": {
 "cterm=0"   :"#000000",
 "cterm=1"   :"#800000",
